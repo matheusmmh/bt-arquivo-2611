@@ -1,6 +1,26 @@
 # Brawl Together
 
-Versão atual: **v1.5**
+Versão atual: **v1.6**
+
+## Novidades da v1.6
+
+- **10 mapas**, cada um com seu cenário, música, plateia e perigos:
+  - Ringue Clássico
+  - Caldeirão de Lava
+  - Castelo dos Pêndulos
+  - Navio Pirata na Tempestade
+  - Caverna de Gelo
+  - Fábrica de Prensas
+  - Estação Lunar
+  - Discoteca Elétrica
+  - Templo da Selva
+  - Circo Maluco
+
+  No menu dá para escolher o mapa ou deixar em **Aleatório**.
+- **Até 8 lutadores**, no modo **Todos contra todos** ou em **Equipes** (azul contra vermelho). Offline você luta contra até 7 bots.
+- **Objetos para arremessar** em cada mapa, cada um com seu som: banquinho, caldeirão, galinha, barril, bola de neve, extintor, torta...
+- **Os bots desviam dos perigos** quando eles avisam (grade brilhando, sombra da estalactite, faixa do pêndulo...).
+- O ringue cresce conforme o número de jogadores.
 
 ## Download
 
@@ -9,7 +29,7 @@ Versão atual: **v1.5**
 | 🪟 **Windows** | [**Baixar para Windows**](https://github.com/matheusmmh/bt-arquivo-2611/releases/latest/download/Brawl.Together.Windows.zip) |
 | 🍎 **Mac** (Apple Silicon M1/M2/M3/M4 e Intel) | [**Baixar para Mac**](https://github.com/matheusmmh/bt-arquivo-2611/releases/latest/download/Brawl.Together.Mac.zip) |
 
-Os mesmos arquivos também estão aqui no repositório (`Brawl Together - Windows.zip` e `Brawl Together - Mac.zip`) e na página da [versão mais recente](https://github.com/matheusmmh/bt-arquivo-2611/releases/latest).
+Os arquivos ficam na página da [versão mais recente](https://github.com/matheusmmh/bt-arquivo-2611/releases/latest). A partir da v1.6 eles passam de 100 MB e não cabem mais dentro do repositório; as versões antigas continuam na lista de [versões](https://github.com/matheusmmh/bt-arquivo-2611/releases).
 
 ## Como abrir
 
@@ -24,7 +44,8 @@ Extraia o zip e abra `Brawl Together.exe` dentro da pasta.
 
 ## Jogar online
 
-- Os dois jogadores precisam estar na **mesma versão** (v1.5).
+- Todos os jogadores precisam estar na **mesma versão** (v1.6).
+- Quem cria a sala escolhe o mapa, o modo e quantos jogadores cabem (de 2 a 8). A luta começa quando o anfitrião clica em **Começar luta**.
 - Deixe a **Steam aberta e logada** antes de abrir o jogo. Windows e Mac jogam juntos.
 - Na mesma rede Wi-Fi também dá para usar a opção de rede local, sem Steam.
 - Se a sala não aparecer na lista: quem criou vê o **código da sala** (Steam) e o **endereço na rede local**. O outro digita um deles em "Procurar salas" e clica em Entrar.
