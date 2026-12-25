@@ -1,26 +1,20 @@
 # Brawl Together
 
-Versão atual: **v1.6**
+Versão atual: **v1.10**
 
-## Novidades da v1.6
+## Novidades da v1.10
 
-- **10 mapas**, cada um com seu cenário, música, plateia e perigos:
-  - Ringue Clássico
-  - Caldeirão de Lava
-  - Castelo dos Pêndulos
-  - Navio Pirata na Tempestade
-  - Caverna de Gelo
-  - Fábrica de Prensas
-  - Estação Lunar
-  - Discoteca Elétrica
-  - Templo da Selva
-  - Circo Maluco
+- **O Ringue agora tem três rodadas:**
+  - **Rodada 1:** boxe normal, com a torcida arremessando objetos no ringue.
+  - **Rodada 2:** cai uma gaiola que dá choque, a luz apaga e os objetos saem de alçapões na lona.
+  - **Rodada 3:** a bola de demolição derruba a parede e aparecem bazuca, granada, dinamite, taco de beisebol e marreta. Quem é acertado em cheio pela explosão se desfaz em pedaços e volta inteiro depois.
+- **Lobby novo:** todos esperam a luta dentro de uma academia de boxe, com saco de pancada, boneco de treino, armário para trocar a cor das luvas e do calção, e coisas para pegar, arremessar e quebrar.
+- **Combate refeito:** jab, cruzado, gancho e uppercut com preparo e peso, socos no corpo, defesa, golpes em quem está caído, e dá para agarrar e arremessar quem desmaiou.
+- **Terceira pessoa** na tecla **T**.
+- **Sangue e hematomas** novos, com inchaço no rosto.
+- **Torcida nova**, só de fãs de luta, e uma música por rodada.
 
-  No menu dá para escolher o mapa ou deixar em **Aleatório**.
-- **Até 8 lutadores**, no modo **Todos contra todos** ou em **Equipes** (azul contra vermelho). Offline você luta contra até 7 bots.
-- **Objetos para arremessar** em cada mapa, cada um com seu som: banquinho, caldeirão, galinha, barril, bola de neve, extintor, torta...
-- **Os bots desviam dos perigos** quando eles avisam (grade brilhando, sombra da estalactite, faixa do pêndulo...).
-- O ringue cresce conforme o número de jogadores.
+**Mapas:** nesta versão só o **Ringue** está no jogo. Os outros nove mapas da v1.6 saíram para serem refeitos.
 
 ## Download
 
@@ -29,7 +23,7 @@ Versão atual: **v1.6**
 | 🪟 **Windows** | [**Baixar para Windows**](https://github.com/matheusmmh/bt-arquivo-2611/releases/latest/download/Brawl.Together.Windows.zip) |
 | 🍎 **Mac** (Apple Silicon M1/M2/M3/M4 e Intel) | [**Baixar para Mac**](https://github.com/matheusmmh/bt-arquivo-2611/releases/latest/download/Brawl.Together.Mac.zip) |
 
-Os arquivos ficam na página da [versão mais recente](https://github.com/matheusmmh/bt-arquivo-2611/releases/latest). A partir da v1.6 eles passam de 100 MB e não cabem mais dentro do repositório; as versões antigas continuam na lista de [versões](https://github.com/matheusmmh/bt-arquivo-2611/releases).
+Os arquivos ficam na página da [versão mais recente](https://github.com/matheusmmh/bt-arquivo-2611/releases/latest). As versões antigas continuam na lista de [versões](https://github.com/matheusmmh/bt-arquivo-2611/releases).
 
 ## Como abrir
 
@@ -42,14 +36,31 @@ Extraia o zip e abra `Brawl Together.exe` dentro da pasta.
 3. Se ainda não abrir, rode também no Terminal `codesign --force --deep -s - `, arraste o `Brawl Together.app` de novo e aperte Enter.
 4. Abra o `Brawl Together.app`. Na primeira vez o Mac pede permissão para o microfone (chat de voz).
 
+## Controles
+
+| Tecla | O que faz |
+|---|---|
+| **WASD** | andar |
+| **Clique esquerdo / direito** | socar com a mão esquerda / direita |
+| **Shift + clique** | cruzado |
+| **Espaço + Shift + clique** | gancho |
+| **Espaço + clique** | uppercut |
+| **Espaço** | defender |
+| **Ctrl** | abaixar |
+| **E** | pegar e largar (com algo na mão, o clique arremessa) |
+| **F** | usar (no lobby) |
+| **T** | trocar entre primeira e terceira pessoa |
+| **H** | mostrar os comandos no lobby |
+| **F11** | tela cheia |
+
 ## Jogar online
 
-- Todos os jogadores precisam estar na **mesma versão** (v1.6).
-- Quem cria a sala escolhe o mapa, o modo e quantos jogadores cabem (de 2 a 8). A luta começa quando o anfitrião clica em **Começar luta**.
+- Todos os jogadores precisam estar na **mesma versão** (v1.10). A v1.6 não conecta com ela.
 - Deixe a **Steam aberta e logada** antes de abrir o jogo. Windows e Mac jogam juntos.
-- Na mesma rede Wi-Fi também dá para usar a opção de rede local, sem Steam.
-- Se a sala não aparecer na lista: quem criou vê o **código da sala** (Steam) e o **endereço na rede local**. O outro digita um deles em "Procurar salas" e clica em Entrar.
+- Quem cria a sala escolhe o modo (**Equipes** ou **Todos**), de 2 a 8 lutadores e quantos bots, e começa a luta.
+- Na mesma rede Wi-Fi também dá para jogar sem Steam.
+- Se a sala não aparecer em "Entrar em sala": quem criou aperta **Esc** e vê o **código da sala**. O outro digita o código (ou o endereço do computador, na mesma rede).
 
 ## Computador fraco?
 
-No menu inicial, ligue **Gráficos leves (potato)**: modelos com bem menos polígonos e efeitos mais leves. As hitboxes não mudam.
+No menu, ligue **Gráficos leves (potato)**: modelos com bem menos polígonos e efeitos mais leves. As hitboxes não mudam.
