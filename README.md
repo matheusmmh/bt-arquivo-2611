@@ -1,9 +1,16 @@
 # Brawl Together
 
-Versão atual: **v1.10**
+Versão atual: **v1.11**
 
-## Novidades da v1.10
+## Novidades da v1.11
 
+**Mudou da v1.10 para a v1.11**
+- **Partida pela internet:** o boneco do outro jogador agora dá passos e anda liso, mesmo com alguém em outro país. Antes ele deslizava com as pernas paradas e aos trancos.
+- Corrigido um erro que se repetia sem parar no menu depois de sair de uma sala.
+- A bazuca aparece sempre no começo da rodada 3. Antes dependia de sorte.
+- O corte nos pedaços do corpo ficou liso, e o sangue não mancha mais a boca.
+
+**Desde a v1.6**
 - **O Ringue agora tem três rodadas:**
   - **Rodada 1:** boxe normal, com a torcida arremessando objetos no ringue.
   - **Rodada 2:** cai uma gaiola que dá choque, a luz apaga e os objetos saem de alçapões na lona.
@@ -55,7 +62,7 @@ Extraia o zip e abra `Brawl Together.exe` dentro da pasta.
 
 ## Jogar online
 
-- Todos os jogadores precisam estar na **mesma versão** (v1.10). A v1.6 não conecta com ela.
+- Todos os jogadores precisam estar na **mesma versão** (v1.11). As anteriores não conectam com ela.
 - Deixe a **Steam aberta e logada** antes de abrir o jogo. Windows e Mac jogam juntos.
 - Quem cria a sala escolhe o modo (**Equipes** ou **Todos**), de 2 a 8 lutadores e quantos bots, e começa a luta.
 - Na mesma rede Wi-Fi também dá para jogar sem Steam.
