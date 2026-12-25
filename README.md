@@ -1,13 +1,19 @@
 # Brawl Together
 
-Versão atual: **v1.11**
+Versão atual: **v1.11.1**
 
-## Novidades da v1.11
+## Novidades da v1.11.1
+
+**Mudou da v1.11 para a v1.11.1**
+- **Sala dos amigos em qualquer país:** a sala de um amigo da Steam agora aparece em "Entrar em sala" mesmo que ele esteja em outra região. Se a Steam recusar a entrada, o jogo liga direto no dono da sala.
+- **Partida pela internet:** o pé do outro jogador não fica mais preso no ar quando ele troca de direção, e quem cai para no mesmo lugar nas duas telas.
+- **Versões diferentes:** a sala mostra de qual versão ela é, e o jogo explica por que não dá para entrar.
+- **Bazuca:** só o tiro direto despedaça. Se explodir perto, joga longe e machuca, também quem atirou.
+- A bazuca volta a sair por sorte na rodada 3, como as outras armas.
 
 **Mudou da v1.10 para a v1.11**
 - **Partida pela internet:** o boneco do outro jogador agora dá passos e anda liso, mesmo com alguém em outro país. Antes ele deslizava com as pernas paradas e aos trancos.
 - Corrigido um erro que se repetia sem parar no menu depois de sair de uma sala.
-- A bazuca aparece sempre no começo da rodada 3. Antes dependia de sorte.
 - O corte nos pedaços do corpo ficou liso, e o sangue não mancha mais a boca.
 
 **Desde a v1.6**
@@ -62,11 +68,11 @@ Extraia o zip e abra `Brawl Together.exe` dentro da pasta.
 
 ## Jogar online
 
-- Todos os jogadores precisam estar na **mesma versão** (v1.11). As anteriores não conectam com ela.
+- Todos os jogadores precisam estar na **mesma versão** (v1.11.1). As anteriores não conectam com ela.
 - Deixe a **Steam aberta e logada** antes de abrir o jogo. Windows e Mac jogam juntos.
 - Quem cria a sala escolhe o modo (**Equipes** ou **Todos**), de 2 a 8 lutadores e quantos bots, e começa a luta.
 - Na mesma rede Wi-Fi também dá para jogar sem Steam.
-- Se a sala não aparecer em "Entrar em sala": quem criou aperta **Esc** e vê o **código da sala**. O outro digita o código (ou o endereço do computador, na mesma rede).
+- A sala dos seus **amigos da Steam** aparece em "Entrar em sala" em qualquer país. Se não aparecer: quem criou aperta **Esc** e vê o **código da sala**. O outro digita o código (ou o endereço do computador, na mesma rede).
 
 ## Computador fraco?
 
